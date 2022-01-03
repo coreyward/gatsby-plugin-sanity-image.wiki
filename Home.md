@@ -1,1 +1,1 @@
-Welcome to the gatsby-plugin-sanity-image wiki!
+* [Using with custom image types in Sanity](/coreyward/gatsby-plugin-sanity-image/wiki/Custom-Sanity-Image-Types)
